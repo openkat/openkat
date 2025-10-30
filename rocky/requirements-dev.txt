@@ -1135,9 +1135,9 @@ pytest-assert-utils==0.3.1 \
     --hash=sha256:a8600b666430764eb7a486de3b21af5542425eb5bd211f6eb1ea30930691812b \
     --hash=sha256:f4d7fa44506c1ed65eb5369100476d74d5d8a86400c4862eab3ea0e9521a22dd
     # via pytest-drf
-pytest-common-subject==1.1.1 \
-    --hash=sha256:2d6372cf887490c879e7889166e728ecb8f9189b3bc218a8698a9d09adf4fa17 \
-    --hash=sha256:edc22c82c2952972e212a9a1be3bd79649c11461b81b7d42408744b34a097d89
+pytest-common-subject==1.1.2 \
+    --hash=sha256:3810b7445dc8b9ff732f6d9d898d8c7aa4939911eba6e365c68ad41f5c8c1c49 \
+    --hash=sha256:7692ab6613e9d15498af3ad9551455d2983a512150a7b34ab16ccdcc76154323
     # via pytest-drf
 pytest-cov==6.2.1 \
     --hash=sha256:25cc6cc0a5358204b8108ecedc51a9b57b34cc6b8c967cc2c01a4e00d8a67da2 \
